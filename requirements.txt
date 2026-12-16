@@ -1,0 +1,13 @@
+numpy
+pandas
+requests
+lxml
+beautifulsoup4
+html5lib
+scikit-learn
+lightgbm
+torch
+mlflow
+streamlit>=1.49
+plotly>=5.18
+joblib
